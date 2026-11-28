@@ -1,0 +1,14 @@
+{
+    "validUser": {
+        "nama": "Dave QA",
+        "password": "Password123"
+    },
+    "wrongPasswordUser": {
+        "password": "WrongPassword999"
+    },
+    "invalidRegister": {
+        "nama": "",
+        "email": "",
+        "password": ""
+    }
+}
